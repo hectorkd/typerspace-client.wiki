@@ -10,4 +10,4 @@
 
 The Shared Repository Model for reference: https://gist.github.com/seshness/3943237
 
-test
+change remote url: git remote set-url <remote-name> https://github.com/hectorkd/typerspace-client.git
